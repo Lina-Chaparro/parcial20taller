@@ -1,0 +1,229 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e5e5e5;
+    font-family: Arial, sans-serif;
+}
+
+/* CONTENEDOR */
+.container {
+    width: 90%;
+    max-width: 1377px;
+    margin: 50px auto;
+    position: relative;
+}
+
+/* HEADER */
+.header {
+    width: 100%;
+    height: 70px;
+    background: #cfcfcf;
+    text-align: center;
+    line-height: 70px;
+    margin-bottom: 40px;
+}
+
+/* ================= */
+/* BLOQUE IZQUIERDO */
+/* ================= */
+.profile-left {
+    position: absolute;
+    left: 0;
+    top: 8%;
+    width: 18%;
+    height: 420px;
+    background: #bdbdbd;
+}
+
+/* ================= */
+/* PERFIL */
+/* ================= */
+.profile {
+    margin-left: 22%;
+    margin-bottom: 20px;
+}
+
+.profile-center {
+    width: 50%;
+    min-height: 200px;
+    background: #d6d6d6;
+    border-radius: 30px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+
+/* NOMBRE */
+.name {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #cfcfcf;
+    padding: 5px 15px;
+}
+
+/* ISLA */
+.island-tag {
+    display: inline-block;
+    margin-left: 22%;
+    margin-bottom: 30px;
+    background: #cfcfcf;
+    padding: 5px 10px;
+}
+
+/* BLOQUE DERECHO */
+.content-largo {
+    position: absolute;
+    right: 0;
+    top: 10%;
+    width: 25%;
+    height: 280px;
+    background: #bdbdbd;
+}
+
+/* ================= */
+/* CONTENIDO */
+/* ================= */
+.content {
+    margin-left: 22%;
+    margin-bottom: 40px;
+}
+
+.content-center {
+    width: 45%;
+    min-height: 240px;
+    background: #d6d6d6;
+    border-radius: 30px;
+    padding: 20px;
+    position: relative;
+}
+
+/* TITULO */
+.content-center h3 {
+    position: absolute;
+    top: -15px;
+    left: 20px;
+    background: #cfcfcf;
+    padding: 5px 10px;
+}
+
+/* LISTA */
+.content-center ul {
+    margin-top: 20px;
+}
+
+.content-center li {
+    list-style: none;
+    margin-bottom: 5px;
+}
+
+/* BOTONES */
+.mini-buttons span {
+    display: inline-block;
+    width: 15%;
+    height: 25px;
+    background: #cfcfcf;
+    border-radius: 10px;
+    margin-right: 5%;
+    margin-top: 10px;
+}
+
+/* ================= */
+/* EXTRA */
+/* ================= */
+.extra {
+    margin-left: 22%;
+    margin-bottom: 40px;
+}
+
+.extra-left,
+.extra-center,
+.extra-right {
+    display: inline-block;
+    vertical-align: top;
+}
+
+/* IZQUIERDA */
+.extra-left {
+    width: 40%;
+    min-height: 180px;
+    background: #d6d6d6;
+    border-radius: 30px;
+    padding: 20px;
+}
+
+/* CENTRO */
+.extra-center {
+    width: 25%;
+    height: 200px;
+    background: #bdbdbd;
+    margin: 0 3%;
+    position: relative;
+    top: -30px;
+}
+
+/* DERECHA */
+.extra-right {
+    width: 25%;
+    min-height: 200px;
+    background: #d6d6d6;
+    border-radius: 30px;
+    padding: 15px;
+    position: relative;
+}
+
+/* TITULO */
+.extra-right h3 {
+    position: absolute;
+    top: -15px;
+    left: 15px;
+    background: #cfcfcf;
+    padding: 5px 10px;
+}
+
+/* MINI LIST */
+.mini-list span {
+    display: block;
+    width: 80%;
+    height: 20px;
+    background: #cfcfcf;
+    border-radius: 10px;
+    margin: 10px auto;
+}
+
+/* ================= */
+/* REDES */
+/* ================= */
+.social {
+    margin-left: 22%;
+}
+
+.social-title {
+    display: inline-block;
+    background: #cfcfcf;
+    padding: 5px 15px;
+    margin-bottom: 10px;
+}
+
+.social-box {
+    width: 100%;
+    min-height: 250px;
+    background: #d6d6d6;
+    border-radius: 30px;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.social-box div {
+    display: inline-block;
+    width: 20%;
+    height: 150px;
+    background: #bdbdbd;
+    margin: 0 3%;
+}
