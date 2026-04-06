@@ -1,229 +1,171 @@
-/* RESET */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
 body {
-    background: #e5e5e5;
+    background: #dcdcdc;
     font-family: Arial, sans-serif;
 }
 
-/* CONTENEDOR */
+/* CONTENEDOR PRINCIPAL */
 .container {
-    width: 90%;
-    max-width: 1377px;
-    margin: 50px auto;
+    width: 80%;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
     position: relative;
 }
 
 /* HEADER */
 .header {
-    width: 100%;
-    height: 70px;
     background: #cfcfcf;
-    text-align: center;
-    line-height: 70px;
-    margin-bottom: 40px;
-}
-
-/* ================= */
-/* BLOQUE IZQUIERDO */
-/* ================= */
-.profile-left {
-    position: absolute;
-    left: 0;
-    top: 8%;
-    width: 18%;
-    height: 420px;
-    background: #bdbdbd;
-}
-
-/* ================= */
-/* PERFIL */
-/* ================= */
-.profile {
-    margin-left: 22%;
-    margin-bottom: 20px;
-}
-
-.profile-center {
-    width: 50%;
-    min-height: 200px;
-    background: #d6d6d6;
-    border-radius: 30px;
-    padding: 20px;
-    text-align: center;
-    position: relative;
-}
-
-/* NOMBRE */
-.name {
-    position: absolute;
-    top: -15px;
-    left: 50%;
-    transform: translateX(-50%);
-    background: #cfcfcf;
-    padding: 5px 15px;
-}
-
-/* ISLA */
-.island-tag {
-    display: inline-block;
-    margin-left: 22%;
+    padding: 10px;
+    font-size: 14px;
     margin-bottom: 30px;
-    background: #cfcfcf;
-    padding: 5px 10px;
 }
 
-/* BLOQUE DERECHO */
-.content-largo {
-    position: absolute;
-    right: 0;
-    top: 10%;
-    width: 25%;
-    height: 280px;
-    background: #bdbdbd;
-}
-
-/* ================= */
-/* CONTENIDO */
-/* ================= */
-.content {
-    margin-left: 22%;
-    margin-bottom: 40px;
-}
-
-.content-center {
-    width: 45%;
-    min-height: 240px;
-    background: #d6d6d6;
-    border-radius: 30px;
-    padding: 20px;
+/* PERFIL */
+.profile {
     position: relative;
+    margin-bottom: 30px;
 }
 
-/* TITULO */
-.content-center h3 {
-    position: absolute;
-    top: -15px;
-    left: 20px;
-    background: #cfcfcf;
-    padding: 5px 10px;
-}
-
-/* LISTA */
-.content-center ul {
-    margin-top: 20px;
-}
-
-.content-center li {
-    list-style: none;
-    margin-bottom: 5px;
-}
-
-/* BOTONES */
-.mini-buttons span {
-    display: inline-block;
-    width: 15%;
-    height: 25px;
-    background: #cfcfcf;
-    border-radius: 10px;
-    margin-right: 5%;
-    margin-top: 10px;
-}
-
-/* ================= */
-/* EXTRA */
-/* ================= */
-.extra {
-    margin-left: 22%;
-    margin-bottom: 40px;
-}
-
-.extra-left,
-.extra-center,
-.extra-right {
+.profile-left {
+    width: 120px;
+    height: 120px;
+    background: #bcbcbc;
     display: inline-block;
     vertical-align: top;
 }
 
-/* IZQUIERDA */
-.extra-left {
-    width: 40%;
-    min-height: 180px;
-    background: #d6d6d6;
-    border-radius: 30px;
-    padding: 20px;
-}
-
-/* CENTRO */
-.extra-center {
-    width: 25%;
-    height: 200px;
-    background: #bdbdbd;
-    margin: 0 3%;
-    position: relative;
-    top: -30px;
-}
-
-/* DERECHA */
-.extra-right {
-    width: 25%;
-    min-height: 200px;
-    background: #d6d6d6;
-    border-radius: 30px;
-    padding: 15px;
-    position: relative;
-}
-
-/* TITULO */
-.extra-right h3 {
-    position: absolute;
-    top: -15px;
-    left: 15px;
-    background: #cfcfcf;
-    padding: 5px 10px;
-}
-
-/* MINI LIST */
-.mini-list span {
-    display: block;
-    width: 80%;
-    height: 20px;
-    background: #cfcfcf;
-    border-radius: 10px;
-    margin: 10px auto;
-}
-
-/* ================= */
-/* REDES */
-/* ================= */
-.social {
-    margin-left: 22%;
-}
-
-.social-title {
+.profile-center {
     display: inline-block;
+    width: 320px;
+    margin-left: 20px;
+}
+
+.name {
     background: #cfcfcf;
-    padding: 5px 15px;
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 12px;
     margin-bottom: 10px;
 }
 
-.social-box {
-    width: 100%;
-    min-height: 250px;
-    background: #d6d6d6;
-    border-radius: 30px;
-    text-align: center;
-    padding-top: 40px;
+.bubble {
+    background: #d9d9d9;
+    padding: 15px;
+    border-radius: 25px;
+    font-size: 12px;
 }
 
-.social-box div {
+/* RECTÁNGULO DERECHO */
+.right-vertical {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 120px;
+    height: 260px;
+    background: #bcbcbc;
+}
+
+/* CONTENT */
+.content {
+    margin-bottom: 30px;
+}
+
+.content-left {
+    width: 120px;
+    height: 120px;
+    background: #bcbcbc;
     display: inline-block;
-    width: 20%;
-    height: 150px;
-    background: #bdbdbd;
-    margin: 0 3%;
+    vertical-align: top;
+}
+
+.content-center {
+    display: inline-block;
+    width: 320px;
+    margin-left: 20px;
+}
+
+.tags span {
+    background: #cfcfcf;
+    padding: 5px 10px;
+    font-size: 12px;
+    margin-right: 10px;
+}
+
+/* BOTONCITOS */
+.mini-buttons span {
+    display: inline-block;
+    width: 50px;
+    height: 12px;
+    background: #cfcfcf;
+    border-radius: 10px;
+    margin: 10px 5px 0 0;
+}
+
+/* EXTRA */
+.extra {
+    margin-bottom: 40px;
+}
+
+.extra-left {
+    width: 250px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.extra-center {
+    width: 200px;
+    height: 120px;
+    background: #bcbcbc;
+    display: inline-block;
+    margin-left: 20px;
+    vertical-align: top;
+}
+
+.extra-right {
+    width: 120px;
+    background: #d9d9d9;
+    padding: 10px;
+    border-radius: 25px;
+    display: inline-block;
+    margin-left: 20px;
+    vertical-align: top;
+}
+
+.title {
+    background: #cfcfcf;
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.mini-list span {
+    display: block;
+    height: 12px;
+    background: #cfcfcf;
+    margin: 8px 0;
+    border-radius: 10px;
+}
+
+/* REDES */
+.social {
+    background: #d9d9d9;
+    border-radius: 25px;
+    padding: 20px;
+}
+
+.social-title {
+    background: #cfcfcf;
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.social-container div {
+    width: 120px;
+    height: 120px;
+    background: #bcbcbc;
+    display: inline-block;
+    margin-right: 20px;
 }
